@@ -1,0 +1,951 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    direction: ltr;
+    font-family: "Raleway";
+}
+/* header */
+nav{
+    width: 100%;
+    background-color: #001f3f;
+    
+}
+
+.w-30{
+        display: inline-block;
+    vertical-align: middle;
+    width: 30%;
+}
+.w-30 img{
+ 
+    width: 30%;
+    margin-left: 50px ;
+    padding: 20px;
+   
+}
+
+
+.w-50{
+        display: inline-block;
+    vertical-align: middle;
+    width: 50%;
+}
+.w-50 ul{
+    list-style: none;
+    width: 100%;
+}
+.w-50 li{
+   
+    list-style: none;
+       display: inline-block;
+    vertical-align: middle;
+   text-align: center;
+   margin-left: 50px;
+}
+
+.w-50 a{
+  
+    list-style: none;
+  color: rgb(160, 173, 184);
+  text-decoration: none;
+ 
+}
+.a1w-50 a{
+    color: rgb(254, 255, 255);
+}
+
+
+.w-10{
+        display: inline-block;
+    vertical-align: middle;
+    width: 10%;
+    margin-left:70px;
+}
+.w-10 button{
+    background-color: #00a6fb;
+    color: rgb(255, 255, 255);
+    border: 7px solid #00a6fb;
+    padding: 2px 18px;
+    border-radius: 5%;
+   
+}
+/* page1 */
+
+.container{
+    width: 100%;
+    height: 100vh;
+    background-image: url(img/background1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.container h2{
+color: rgb(255, 255, 255);
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+font-size: 30px;
+font-weight: 600;
+line-height: 50px;
+text-align: center;
+padding-bottom: 20px;
+}
+#h2-container{
+    padding-top: 40px;
+    padding-bottom: 0px;
+}
+
+.container  p{
+color: rgb(255, 255, 255);
+text-align: center;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+font-weight: 300;
+font-size: 15px;
+letter-spacing:1px;
+line-height: 20px;
+}
+.container  img{
+width: 35%;
+margin: 70px;
+margin-left: 35%;
+
+}
+/* page2 */
+.page2{
+    background-color: #001f3f;
+    width: 100%;
+    height: 80vh;
+  
+}
+.page2 h2{
+    color: rgb(255, 255, 255);
+
+font-size: 30px;
+font-weight: 550;
+position: relative;
+top: 50px;
+text-align: center;
+padding-top: 20px; 
+}
+/* card1 */
+.card1{
+    width: 20%;
+     aspect-ratio: 1/1;
+      display: inline-block;
+    vertical-align: middle;
+    position: relative;
+    top: 15%;
+    margin-left: 20%; 
+    padding: 10px;
+    border-radius: 5%;
+    background-color: #0f2733;
+    border: 1px solid rgb(56, 54, 54);
+}
+.card1 img{
+     display: inline;
+    vertical-align: middle;
+  
+}
+.card1 h3{
+
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: aliceblue;
+   padding-left: 5px;
+}
+.card1 h4{
+    position: absolute;
+ left: 77px;
+top: 55px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(208, 216, 223);  
+font-size: 10px;
+font-weight: 350;
+}
+.card1 p{
+    display: inline-block;
+  
+   color: rgb(156, 159, 161);
+  
+   padding: 10px;
+  
+   text-align: justify;
+}
+.img-icon-card1{
+    padding: 7px;
+}
+
+/* card2 */
+
+.card2{
+    width: 20%;
+    aspect-ratio: 1/1;
+      display: inline-block;
+    vertical-align: middle;
+    position: relative;
+    top: 15%;
+     margin: 20px; 
+    padding: 10px;
+    border-radius: 5%;
+    background-color: #0f2733;
+    border: 1px solid rgb(56, 54, 54);
+}
+.card2 img{
+     display: inline;
+    vertical-align: middle;
+  
+}
+.card2 h3{
+
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: aliceblue;
+   padding-left: 5px;
+}
+
+.card2 h4{
+    position: absolute;
+ left: 77px;
+top: 55px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(208, 216, 223);  
+font-size: 10px;
+font-weight: 350;
+}
+.card2 p{
+    display: inline-block;
+  
+   color: rgb(156, 159, 161);
+  
+   padding: 10px;
+  
+   text-align: justify;
+}
+.img-icon-card2{
+    padding-top: 40px;
+}
+
+/* card3 */
+
+.card3{
+    width: 20%;
+      display: inline-block;
+    vertical-align: middle;
+    position: relative;
+    top: 15%;
+    aspect-ratio: 1/1;
+    padding: 10px;
+    border-radius: 5%;
+    background-color: #0f2733;
+    border: 1px solid rgb(56, 54, 54);
+}
+.card3 img{
+     display: inline;
+    vertical-align: middle;
+  
+}
+.card3 h3{
+
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: aliceblue;
+   padding-left: 5px;
+}
+
+.card3 h4{
+    position: absolute;
+ left: 77px;
+top: 55px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(208, 216, 223);  
+font-size: 10px;
+font-weight: 350;
+}
+
+
+.card3 p{
+    display: inline-block;
+  
+   color: rgb(156, 159, 161);
+  
+   padding: 10px;
+  
+   text-align: justify;
+}
+.img-icon-card3{
+    padding-top: 78px;
+    position: relative;
+  
+}
+
+/* page3 */
+.page3{
+    width: 100%;
+    height: 70vh;
+    background-color: #BCD1E7;
+    position: relative;
+    padding: 3% 8%;
+}
+.text-page3{
+
+ display: inline-block;
+vertical-align: middle;
+width: 40%;
+margin: 10% 0px 0px 80px;
+
+}
+.text-page3 h3{
+
+width: 50%;
+color: rgb(0, 0, 0);
+font-family: "Raleway";
+font-size: 30px;
+font-weight: 700;
+text-align: center;
+
+}
+.text-page3 p{
+
+width: 70%;
+color: rgb(116, 113, 113);
+font-family: "Raleway";
+font-size: 15px;
+font-weight: 500;
+text-align: center;
+text-align: justify;
+padding: 20px;
+}
+
+.img-page3{
+  
+ display: inline-block;
+ width: 40%;
+ position: absolute;
+ top: 15%;
+
+}
+.img-page3 img{
+ display: inline-block;
+ width: 90%;
+
+}
+/* page4 */
+.page4{
+    padding-left: 20%;
+    background-color: #001f3f;
+    width: 100%;
+    height: 80vh;
+}
+.img-page4{
+ width: 50%;
+position: relative;
+}
+
+.img-page4 img{
+ width: 80%;
+  margin-top: 8%;
+  margin-left: 15%;
+}
+/* text */
+.text-page4{
+    width: 50%;
+    aspect-ratio: 1/1;
+    padding: 3%;
+    background-color: #00a6fb;
+    position: absolute;
+    top: 20%;
+    left: 74%;
+
+}
+.text-page4 h3,p{
+   color: aliceblue;
+  font-family: "Raleway";
+  font-size: 9px;
+  padding: 10px;
+}
+.text-page4 h3{
+     font-size: 20px;
+}
+.text-page4 button{
+    
+     color:#2947A9;
+     background-color: aliceblue;
+     border: 5px  solid aliceblue;
+     border-radius: 5px;
+     padding:  5px 13px;
+     font-family: "Raleway";
+     font-size: 10px;
+     font-weight: bold;
+     margin-left: 10px;
+}
+/* page5 */
+.page5{
+    width: 100%;
+    height: 60vh;
+    padding: 0 5%;
+      background-color: #001f3f;
+      
+}
+
+.text-page5{
+    width: 40%;
+     display: inline-block;
+    vertical-align: top;
+    padding-left: 5%;
+    margin-left: 5%;
+}
+.text-page5 h3{
+    width: 30%;
+    color: rgb(255, 255, 255);
+      font-family: "Raleway";
+     font-size: 30px;
+     font-weight: bold;
+     padding: 10px;
+}
+
+.text-page5 p{
+    width: 70%;
+    color: rgb(255, 255, 255);
+      font-family: "Raleway";
+     font-size: 10px;
+     font-weight: 30px;
+     padding: 10px;
+}
+
+.text-page5 ul{
+    width: 80%;
+    color: rgb(255, 255, 255);
+    
+     padding-left: 30px;
+}
+ .text-page5 ul li{
+    width: 100%;
+    color: rgb(255, 255, 255);
+      font-family: "Raleway";
+     font-size: 10px;
+     font-weight: 30px;
+     line-height: 1.8;
+}
+.img-page5{
+    width: 40%;
+    display: inline-block;
+   position: relative;
+}
+.img-page5-relative{
+    width: 55%;
+    margin-left: 40%;
+}
+.card-img-page5{
+    background-color: aliceblue;
+    width: 50%;
+    height:25vh;
+    padding: 10px;
+    border-radius: 5%;
+    border: 1px solid rgb(226, 220, 220);
+    position: absolute;
+    top: 60%;
+    left: 30%;
+}
+
+
+.card-img-page5-absolute{
+     display: inline-block;
+    vertical-align: middle;
+  width: 20%;
+  border: 2px solid #170586;
+  border-radius: 50%;
+}
+.card-img-page5 h3{
+
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(17, 1, 73);
+   padding-left: 5px;
+}
+
+
+.card-img-page5 h4{
+    position: absolute;
+ left: 70px;
+top: 50px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(55, 58, 60);  
+font-size: 10px;
+font-weight: 400;
+}
+.card-img-page5 p{
+    display: inline-block;
+  
+   color: rgb(90, 92, 94);
+  
+   padding: 10px;
+  
+   text-align: justify;
+}
+/* 6 */
+.page6{
+    width: 100%;
+    height: 60vh;
+    background-color: aliceblue;
+}
+.text-page6 {
+   display: inline-block;
+   
+   width: 40%;
+   padding: 5% 0 5% 15% ;
+}
+
+.text-page6 p{
+    color: #595757;
+    font-size: 10px;
+font-weight: 550;
+text-align: justify;
+width: 100%;
+line-height: 1.7;
+
+}
+.text-page6 h3{
+    color: #001F3F;
+;
+    font-size: 30px;
+font-weight: 550;
+padding-left: 8px;
+}
+
+.img-page6{
+    width: 40%;
+    display: inline-block;
+   position: relative;
+}
+.img-page6-relative{
+    width: 55%;
+    margin-left: 40%;
+}
+.card-img-page6{
+    background-color: aliceblue;
+    width: 50%;
+    height:25vh;
+    padding: 10px;
+    border-radius: 5%;
+    border: 1px solid rgb(226, 220, 220);
+    position: absolute;
+    top: 60%;
+    left: 30%;
+}
+
+
+.card-img-page6-absolute{
+     display: inline-block;
+    vertical-align: middle;
+  width: 20%;
+  border: 2px solid #170586;
+  border-radius: 50%;
+}
+.card-img-page6 h3{
+
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(17, 1, 73);
+   padding-left: 5px;
+}
+
+
+.card-img-page6 h4{
+    position: absolute;
+ left: 77px;
+top: 50px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(55, 58, 60);  
+font-size: 10px;
+font-weight: 400;
+}
+.card-img-page6 p{
+    display: inline-block;
+  
+   color: rgb(90, 92, 94);
+  
+   padding: 10px;
+  
+   text-align: justify;
+}
+/* 7 */
+.page7{
+    width: 100%;
+    height: 60vh;
+    background-color: #001F3F;
+}
+
+.text-page7{
+    width: 40%;
+    display: inline-block;
+    vertical-align: top;
+    padding: 5% 0 5% 15%;
+}
+.text-page7 h3{
+       color: #ffffff;
+
+    font-size: 30px;
+font-weight: 550;
+padding-left: 8px;
+}
+.text-page7 p{
+    width: 90%;
+color: #d1cfcf;
+ font-size: 10px;
+font-weight: 550;
+text-align: justify;
+line-height: 1.7;
+}
+.text-page7 ul{
+   color: #d1cfcf;
+ font-size: 10px;
+font-weight: 550;
+text-align: justify;
+width: 100%;
+line-height: 1.7;
+padding-left:30px ;
+padding-bottom:20px ;
+   
+}
+/*  */
+.img-page7{
+    width: 40%;
+    display: inline-block;
+   position: relative;
+   padding-top: 5%;
+}
+.img-page7-relative{
+    width: 55%;
+    margin-left: 40%;
+}
+.card-img-page7{
+    background-color: aliceblue;
+    width: 50%;
+    height:25vh;
+    padding: 10px;
+    border-radius: 5%;
+    border: 1px solid rgb(226, 220, 220);
+    position: absolute;
+    top: 72%;
+    left: 33%;
+}
+
+
+.card-img-page7-absolute{
+     display: inline-block;
+    vertical-align: middle;
+  width: 20%;
+  border: 2px solid #170586;
+  border-radius: 50%;
+}
+.card-img-page7 h3{
+
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(17, 1, 73);
+   padding-left: 5px;
+}
+.card-img-page7 h4{
+    position: absolute;
+ left: 77px;
+top: 50px;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    color: rgb(55, 58, 60);  
+font-size: 10px;
+font-weight: 400;
+}
+.card-img-page7 p{
+    display: inline-block;
+  
+   color: rgb(90, 92, 94);
+  
+   padding: 10px;
+  
+   text-align: justify;
+}
+/* page8 */
+.page8{
+    width: 100%;
+    height: 80vh;
+    background-color: #001F3F;
+}
+.content-page8{
+    width: 40%;
+  
+    padding: 5% ;
+    display: inline-block;
+    vertical-align: top;
+}
+.text-page8{
+width: 70%;
+
+
+margin: 0% 1% 5% 20% ;
+border-left: 3px solid #00A6FB;
+}
+.text-page8 p {
+
+color: #00A6FB;
+font-size: 20px;
+font-weight: 700;
+text-align: justify;
+line-height: 1.7;
+}
+.text-page8  h3{
+
+  color: aliceblue;
+font-size: 20px;
+font-weight: 550;
+padding-left: 8px;
+}
+
+
+
+.img1-content-page8{
+width: 13%;
+ margin-left: 20%;
+ padding: 5px;
+ 
+}
+
+.img2-content-page8{
+ width: 13%;
+ padding: 5px;
+}
+/*  */
+.card1-page8{
+ width: 20%;
+ height: 70vh;
+ background-color:  #F2C110;
+ height: fit-content;
+  padding: 1% 1% 2% 1%;
+ display: inline-block;
+ vertical-align: middle;
+ border-radius: 3%;
+ margin: 2%;
+}
+.card2-page8{
+    width: 20%;
+  height: fit-content;
+  padding: 1% 1% 2% 1%;
+    background-color: #F44900;
+    display: inline-block;
+ vertical-align: middle;
+ border-radius: 3%;
+ margin: 2%;
+}
+
+
+.card1-page8 p{
+     color: rgb(11, 11, 11);
+font-size: 20px;
+font-weight: 550;
+
+}
+.card2-page8 p{
+     color: rgb(7, 7, 7);
+font-size: 20px;
+font-weight: 550;
+
+}
+  .card1-page8 button{
+    border-radius: 3px;
+    background-color: #0a0a0a;
+    color: #F2C110;
+    border: 5px solid black;
+    padding: 5px;
+    margin-left: 5px;
+}
+  .card2-page8 button{
+    border-radius: 3px;
+    background-color: #0a0a0a;
+    color: #F44900;
+    border: 5px solid black;
+    padding: 5px;
+    margin-left: 5px;
+}
+/* 9 */
+.page9{
+    width: 100%;
+    height: 70vh;
+    background-color: #BCD1E7;
+}
+.img-page9{
+    width: 40%;
+    display: inline-block;
+    vertical-align: top;
+    padding-left: 70px;
+}
+
+
+.content-page9{
+    width: 40%;
+     display: inline-block;
+    vertical-align: middle;
+    margin: 5%;
+}
+.h4-page9{
+   
+    width: 15%;
+    color: #00A6FB;
+    border-right:3px solid #00A6FB;
+    margin-left: 90%;
+    font-size: 20px;
+font-weight: 700;
+
+}
+.content-page9 p{
+color: #0a0a0a;
+width: 60%;
+    font-size: 30px;
+font-weight: 700;
+margin-left: 45%;
+}
+input{
+   
+    display: block;
+    border-radius: 5px;
+    padding: 7px 8px;
+    margin: 10px 5px 5px 50%;
+    border: none;
+     width: 60%;
+ 
+     
+}
+.submit-input-page9{
+    width: 60%;
+    background-color: #00A6FB;
+    color: #ffffff;
+}
+.Message-input-page9{
+    width: 60%;
+    height: 10vh;
+  
+}
+/* footer */
+
+.footer-container{
+  width: 100%;
+    padding: 1% calc(9%/4);
+   
+    height: fit-content;
+    background-color: #001F3F;
+    
+}
+
+.footer-section1{
+    width: 30%;
+    display: inline-block;
+
+}
+.footer-section1 p{
+    width: 36%;
+ color: #a5a3a3;
+font-size: 10px;
+font-weight: 500;
+line-height: 1.7;
+}
+.footer-section2{
+padding: 2%;
+    width: 30%;
+     display: inline-block;
+     margin: 10px;
+}
+.footer-section2 h4{
+font-size: 20px;
+font-weight: 700;
+color: #f0f3f6;
+margin: 20px;
+}
+.footer-section2 img{
+display: inline-block;
+vertical-align: middle;
+}
+.footer-section2 h5{
+font-size: 10px;
+font-weight: 300;
+color: #f0f3f6;
+display: inline-block;
+vertical-align: middle;
+text-align: center;
+}
+.footer-section2 h6{
+font-size: 10px;
+font-weight: 300;
+color: #f0f3f6;
+padding: 5px;
+margin: 10px;
+}
+.footer-section2 p{
+font-size: 14px;
+font-weight: 300;
+color: #f0f3f6;
+padding: 40px 0px;
+
+}
+.footer-section3{
+    width: 30%;
+     display: inline-block;
+     padding: 0% 5% 10% 5%;
+     margin-left: 5%;
+  
+}
+.footer-section3 h5{
+   font-size: 20px;
+font-weight: 700;
+color: #f0f3f6;
+
+}
+.footer-section3 img{
+width: 10%;
+padding: 10px 5px;
+display: inline-block;
+vertical-align: middle;
+}
+
+.footer-section3 p{
+font-size: 15px;
+font-weight: 700;
+color: #f0f3f6;
+display: inline-block;
+vertical-align: middle;
+
+
+}
+.footer-section3-img{
+display: inline-block;
+vertical-align: middle;
+}
+.footer-section3-h6{
+font-size: 10px;
+font-weight: 300;
+color: #f0f3f6;
+display: inline-block;
+vertical-align: middle;
+text-align: center;
+}
+
+.pra-footer{
+color: #a5a3a3;
+font-size: 20px;
+font-weight: 500;
+line-height: 1.7;
+margin-left: 30%;
+}
